@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<meta name="preview-revision" content="2abfd84d875055b2">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UXEKAN G09 — Amazon Listing Preview（内部预览）</title>
 <style>
@@ -146,11 +147,11 @@
   <div class="sec">
     <h2>From the brand</h2>
     <div class="aplus bs">
-      <img class="hero" src="assets/aplus/BrandStory/BS_background_1464x625.jpg" alt="UXEKAN Brand Story">
+      <img class="hero" src="assets/2abfd84d875055b2/aplus/BrandStory/BS_background_1464x625.jpg" alt="UXEKAN Brand Story">
       <div class="cards">
-        <img src="assets/aplus/BrandStory/BS_card_promise_362x453.jpg" alt="Our Promise">
-        <img src="assets/aplus/BrandStory/BS_card_blue_362x453.jpg" alt="UXEKAN Short Gun Blue">
-        <img src="assets/aplus/BrandStory/BS_card_black_362x453.jpg" alt="UXEKAN Short Gun Black">
+        <img src="assets/2abfd84d875055b2/aplus/BrandStory/BS_card_promise_362x453.jpg" alt="Our Promise">
+        <img src="assets/2abfd84d875055b2/aplus/BrandStory/BS_card_blue_362x453.jpg" alt="UXEKAN Short Gun Blue">
+        <img src="assets/2abfd84d875055b2/aplus/BrandStory/BS_card_black_362x453.jpg" alt="UXEKAN Short Gun Black">
       </div>
     </div>
   </div>
@@ -162,21 +163,21 @@
 
   <div class="sec">
     <h2>Videos</h2>
-    <video id="vid2" controls style="width:100%;max-width:970px;display:block;margin:0 auto" src="assets/video/G09_main_video_placeholder_1920x1080.mp4"></video>
+    <video id="vid2" controls style="width:100%;max-width:970px;display:block;margin:0 auto" src="assets/2abfd84d875055b2/video/G09_main_video_placeholder_1920x1080.mp4"></video>
   </div>
 </div>
 
 <script>
 const SKU = {
-  blue:  {code:"UX-PW-G09L", name:"Blue",  dir:"assets/gallery/UX-PW-G09L/", ap:"assets/aplus/UX-PW-G09L/"},
-  black: {code:"UX-PW-G09H", name:"Black", dir:"assets/gallery/UX-PW-G09H/", ap:"assets/aplus/UX-PW-G09H/"}
+  blue:  {code:"UX-PW-G09L", name:"Blue",  dir:"assets/2abfd84d875055b2/gallery/UX-PW-G09L/", ap:"assets/2abfd84d875055b2/aplus/UX-PW-G09L/"},
+  black: {code:"UX-PW-G09H", name:"Black", dir:"assets/2abfd84d875055b2/gallery/UX-PW-G09H/", ap:"assets/2abfd84d875055b2/aplus/UX-PW-G09H/"}
 };
 const IMGS = [
-  ["MAIN","主图","本商品抠图（带品牌枪 + 对应勾选蓝/黑的彩盒 + 5色喷嘴方向统一 + 2转接头）","纯白底、无文字；黑色彩盒勾选 Black；红0°方向已统一"],
+  ["MAIN","主图","本商品抠图（带品牌枪 + 对应勾选蓝/黑的彩盒 + 5色喷嘴按0°→65°排列 + 2转接头）","纯白底、无文字；黑色彩盒勾选 Black；红0°已改为一致俯视视角"],
   ["PT01","接头使用 ✅（前置首图）","转接头实拍抠图 + 程序绘制","优先解决竞品头号退货痛点（接口买错、不接花园水管）"],
   ["PT02","防缠绕 ✅","抠图 + AI 背景 bg_dark_studio","核心差异化卖点"],
   ["PT03","内部构造","说明书线稿 + AI 背景","解决漏水/耐用担忧"],
-  ["PT04","5色喷嘴用途 + 包装清单","实拍喷嘴抠图（红0°方向统一、15°黄色校准）","红0°/黄15°/绿25°/白40°/黑65°"],
+  ["PT04","5色喷嘴用途 + 包装清单","实拍喷嘴抠图（红0°俯视视角统一、15°黄色校准、按0°→65°排列）","红0°/黄15°/绿25°/白40°/黑65°"],
   ["PT05","省力扳机 ✅","抠图 + 局部放大","手感与安全锁卖点"],
   ["PT06","对比图 ✅","抠图 + 程序绘制","与普通原装长杆对比，强化升级理由"],
   ["PT07","产品索引图","抠图 + 标注","180°F 暂定 🟡"],
@@ -201,7 +202,7 @@ const BUL = [
 let col = "blue", cur = 0, carIdx = 0;
 const $ = id => document.getElementById(id);
 function media(){ return IMGS.map(r => ({type:"img", src: SKU[col].dir + r[0] + ".jpg", meta:r}))
-  .concat([{type:"video", src:"assets/video/G09_main_video_placeholder_1920x1080.mp4", meta:["VIDEO","主视频（占位）","图片动效合成（ffmpeg）","实拍视频制作中，到位后替换"]}]); }
+  .concat([{type:"video", src:"assets/2abfd84d875055b2/video/G09_main_video_placeholder_1920x1080.mp4", meta:["VIDEO","主视频（占位）","图片动效合成（ffmpeg）","实拍视频制作中，到位后替换"]}]); }
 function show(i){
   cur = i; const m = media()[i]; const st = $("stage");
   st.querySelectorAll("img,video").forEach(e => e.remove());
@@ -330,12 +331,8 @@ $("rv").onclick = () => { document.body.classList.toggle("review"); $("rv").clas
 render();
 </script>
 <script>
-if (window.matchMedia('(max-width: 640px)').matches) {
-  document.querySelector('[data-view="mobile"]').click();
-}
-if (new URLSearchParams(window.location.search).get('review') === '1') {
-  document.getElementById('rv').click();
-}
+if (window.matchMedia('(max-width: 640px)').matches) document.querySelector('[data-view="mobile"]').click();
+if (new URLSearchParams(window.location.search).get('review') === '1') document.getElementById('rv').click();
 </script>
 </body>
 </html>
