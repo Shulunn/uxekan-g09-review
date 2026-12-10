@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<meta name="preview-revision" content="2abfd84d875055b2">
+<meta name="preview-revision" content="e40b2cc79cf38fb1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UXEKAN G09 — Amazon Listing Preview（内部预览）</title>
+<title>UXEKAN G09 — Amazon Listing Preview（2026-12-11 按老板意见更新版）</title>
 <style>
   :root{--p:#8E2DE2;--p-soft:#f6f0ff;--p-dark:#5a189a;--amz:#131921;--link:#007185;--price:#B12704}
-  *{box-sizing:border-box} body{margin:0;font-family:"Amazon Ember",Arial,sans-serif;color:#0f1111;background:#e3e6e6}
-  .topbar{background:var(--amz);color:#fff;display:flex;align-items:center;gap:18px;padding:10px 20px;position:sticky;top:0;z-index:20}
+  *{box-sizing:border-box} body{margin:0;font-family:"Amazon Ember","Segoe UI",Arial,sans-serif;color:#0f1111;background:#e3e6e6}
+  .topbar{background:var(--amz);color:#fff;display:flex;align-items:center;gap:14px;padding:10px 20px;position:sticky;top:0;z-index:30}
   .topbar b{font-size:20px} .topbar .sp{flex:1}
   .btn{border:1px solid #888;background:#232f3e;color:#fff;padding:6px 12px;border-radius:6px;cursor:pointer;font-size:13px}
   .btn.on{background:var(--p);border-color:var(--p)}
@@ -26,69 +26,95 @@
   .stage{position:relative;aspect-ratio:1/1;border:1px solid #eee;display:flex;align-items:center;justify-content:center;background:#fff;min-width:0}
   .mobile .stage{order:1} .mobile .buy{order:3}
   .stage img,.stage video{width:100%;height:100%;object-fit:contain}
-  .tag{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.72);color:#fff;font-size:12px;padding:4px 8px;border-radius:4px;display:none}
+  .tag{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.76);color:#fff;font-size:12px;padding:4px 8px;border-radius:4px;display:none;z-index:4}
   .review .tag{display:block}
-  .buy h1{font-size:24px;line-height:1.3;font-weight:400;margin:0 0 6px} .mobile .buy h1{font-size:17px}
+  .buy h1{font-size:23px;line-height:1.32;font-weight:400;margin:0 0 6px} .mobile .buy h1{font-size:17px}
   .brandlink{color:var(--link);font-size:14px;text-decoration:none}
   .stars{color:#de7921;font-size:14px;margin:6px 0} .muted{color:#565959;font-size:13px}
   hr{border:0;border-top:1px solid #ddd;margin:12px 0}
   .price{font-size:28px} .price sup{font-size:13px}
   .swatches{display:flex;gap:10px;margin:8px 0}
-  .sw{border:1px solid #aaa;border-radius:8px;padding:4px;cursor:pointer;text-align:center;font-size:12px;width:76px}
-  .sw img{width:64px;height:64px;object-fit:contain} .sw.on{border:2px solid #007185}
+  .sw{border:1px solid #aaa;border-radius:8px;padding:4px;cursor:pointer;text-align:center;font-size:12px;width:78px}
+  .sw img{width:66px;height:66px;object-fit:contain} .sw.on{border:2px solid #007185;background:#f4fbfd}
   ul.bul{padding-left:18px;margin:6px 0} ul.bul li{font-size:14px;line-height:1.45;margin-bottom:6px}
   .specs{font-size:14px;border-collapse:collapse} .specs td{padding:4px 12px 4px 0;vertical-align:top} .specs td:first-child{font-weight:700;width:150px}
-  .sec{padding:20px;border-top:1px solid #ddd} .sec h2{font-size:21px;margin:0 0 14px}
-  .aplus{max-width:970px;margin:0 auto} .aplus img{width:100%;display:block}
-  .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px} .row4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  .mobile .row3,.mobile .row4{grid-template-columns:1fr 1fr}
-  .cap h4{margin:8px 0 4px;font-size:15px} .cap p{margin:0;font-size:13px;color:#333}
-  .ah{font-size:20px;font-weight:700;margin:28px 0 12px;display:flex;align-items:center;gap:10px}
-  .ah::before{content:"";display:inline-block;width:6px;height:22px;border-radius:3px;background:var(--p)}
-  .ap{font-size:14px;color:#333;line-height:1.5}
-  /* Brand Story */
+
+  .sec{padding:22px 20px;border-top:1px solid #ddd} .sec h2{font-size:21px;margin:0 0 14px}
+  .aplus{max-width:1120px;margin:0 auto}
+  .aplus img{width:100%;display:block}
+  .ah{font-size:21px;font-weight:700;margin:30px 0 14px;display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+  .ah-left{display:flex;align-items:center;gap:10px}
+  .ah-left::before{content:"";display:inline-block;width:6px;height:22px;border-radius:3px;background:var(--p)}
+
+  /* Brand Story (2 color cards only per Row 18) */
   .bs img.hero{border-radius:10px;border:1px solid #e6dff2}
-  .bs .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
-  .bs .cards img{width:100%;height:auto;border-radius:10px;border:1px solid #e6dff2;box-shadow:0 4px 14px rgba(90,24,154,.08)}
-  .mobile .bs .cards{grid-template-columns:1fr}
-  /* Swipeable Scenario Carousel */
-  .car-wrap{position:relative;margin-top:8px}
-  .car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:12px;scrollbar-width:none}
-  .car-track::-webkit-scrollbar{display:none}
-  .car-slide{flex:0 0 100%;scroll-snap-align:start;position:relative}
-  .car-slide img{width:100%;height:auto;display:block;border-radius:12px}
-  .car-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;
-    background:rgba(20,16,32,.72);color:#fff;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:5}
-  .car-btn:hover{background:var(--p)} .car-prev{left:12px} .car-next{right:12px}
-  .car-bar{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px}
-  .car-dot{width:10px;height:10px;border-radius:50%;background:#d6c6ee;border:0;padding:0;cursor:pointer;transition:all .2s}
-  .car-dot.on{background:var(--p);width:26px;border-radius:5px}
-  .car-hint{font-size:12px;color:#666;margin-left:8px}
-  /* Advantages & Comparison Table */
-  .adv-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:10px 0 18px}
-  .mobile .adv-grid{grid-template-columns:1fr}
-  .adv-card{background:var(--p-soft);border-left:4px solid var(--p);border-radius:8px;padding:14px 16px}
-  .adv-card h4{margin:0 0 6px;font-size:15px;color:var(--p-dark)}
-  .adv-card p{margin:0;font-size:13px;color:#333;line-height:1.45}
-  .tbl-wrap{overflow-x:auto;border-radius:10px;border:1px solid #e2d8f3;margin-top:10px}
-  table.cmp{width:100%;border-collapse:collapse;font-size:13.5px;min-width:560px}
-  table.cmp th,table.cmp td{padding:11px 14px;border-bottom:1px solid #ece6f6;text-align:left;vertical-align:middle}
-  table.cmp thead th{background:#231b33;color:#fff;font-weight:700}
-  table.cmp thead th.ours{background:var(--p);color:#fff}
-  table.cmp tbody td.ours{background:#faf6ff;font-weight:600;color:#1a1026}
-  table.cmp tbody td:first-child{font-weight:700;color:#2c2538;background:#fcfbfe;width:24%}
-  .ok{color:#1b8a4b;font-weight:700} .no{color:#999}
-  .tech-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid #e2d8f3;border-radius:10px;overflow:hidden;margin-top:10px}
-  .mobile .tech-grid{grid-template-columns:1fr}
-  .tech-row{display:flex;border-bottom:1px solid #ece6f6;font-size:13.5px}
-  .tech-row b{width:46%;background:var(--p-soft);color:var(--p-dark);padding:9px 12px}
-  .tech-row span{width:54%;padding:9px 12px;color:#222}
-  .faq b{display:block;margin-top:10px;font-size:14px} .faq span{font-size:14px;color:#333}
-  .flag{background:#fff3cd;border:1px solid #ffe08a;border-radius:4px;padding:0 4px;font-size:12px;display:none}
-  .review .flag{display:inline}
+  .bs .cards2{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:18px;margin-top:14px;justify-content:center}
+  .bs .cards2 .bscard{cursor:pointer;border-radius:10px;overflow:hidden;border:2px solid #e6dff2;box-shadow:0 4px 14px rgba(90,24,154,.08);transition:transform .15s}
+  .bs .cards2 .bscard:hover{transform:translateY(-2px);border-color:var(--p)}
+  .mobile .bs .cards2{grid-template-columns:1fr 1fr}
+
+  /* Module 2: 包含文本的高级双图片 (650:350 x 2) */
+  .dual-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .mobile .dual-grid{grid-template-columns:1fr}
+  .dual-card img{border-radius:10px;border:1px solid #e8e2f4}
+  .dual-card h4{margin:10px 0 4px;font-size:16px;color:#111}
+  .dual-card p{margin:0;font-size:13.5px;color:#444;line-height:1.45}
+
+  /* Module 3: 高级比较表 2 (300:225 x 3) */
+  .cmp3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;border:1px solid #e5ddf4;border-radius:12px;padding:16px;background:#fcfbfe}
+  .mobile .cmp3{grid-template-columns:1fr}
+  .cmp-col{background:#fff;border:1px solid #e8e4f0;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+  .cmp-col.ours{border:2px solid var(--p);box-shadow:0 8px 24px rgba(142,45,226,.12)}
+  .cmp-col img{aspect-ratio:4/3;object-fit:cover}
+  .cmp-col .ctitle{padding:11px 14px;font-weight:700;font-size:15px;text-align:center;background:#f2eff8;color:#221e2e}
+  .cmp-col.ours .ctitle{background:var(--p);color:#fff}
+  .cmp-item{padding:10px 14px;border-top:1px solid #efeaf8;font-size:13px;line-height:1.4}
+  .cmp-item b{display:block;font-size:11.5px;text-transform:uppercase;color:#746d88;margin-bottom:3px;letter-spacing:.5px}
+  .cmp-col.ours .cmp-item b{color:var(--p)}
+  .mini-toggle{font-size:12px;border:1px solid var(--p);background:#fff;color:var(--p);padding:4px 10px;border-radius:20px;cursor:pointer;font-weight:600}
+  .mini-toggle.on{background:var(--p);color:#fff}
+
+  /* Module 4 & 5: 高级规则轮播 (Amazon Premium Regimen Carousel 1464:600) */
+  .reg-box{position:relative;border-radius:12px;overflow:hidden;border:1px solid #e2daf2;background:#f5f1fc}
+  .reg-stage{position:relative;width:100%;aspect-ratio:1464/600;overflow:hidden}
+  .reg-stage img{width:100%;height:100%;object-fit:cover}
+  .reg-text{position:absolute;left:24px;top:50%;transform:translateY(-50%);width:270px;background:rgba(22,18,34,.84);
+    backdrop-filter:blur(6px);color:#fff;padding:18px 20px;border-radius:10px;border-left:4px solid var(--p);z-index:4}
+  .reg-text .step{font-size:11.5px;text-transform:uppercase;letter-spacing:1.2px;color:#d6b6ff;font-weight:700}
+  .reg-text h4{margin:6px 0 8px;font-size:18px;line-height:1.2}
+  .reg-text p{margin:0;font-size:13px;line-height:1.45;color:#e8e2f4}
+  .reg-tabs{position:absolute;right:22px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;width:205px;z-index:4}
+  .reg-tab{border:1px solid rgba(142,45,226,.28);background:rgba(255,255,255,.92);color:#221e2e;padding:9px 14px;border-radius:22px;
+    font-size:12.5px;font-weight:700;text-align:left;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.10);transition:all .15s}
+  .reg-tab.on{background:var(--p);color:#fff;border-color:var(--p);transform:translateX(-4px)}
+  .reg-nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;
+    background:rgba(255,255,255,.88);color:#181522;font-size:20px;font-weight:700;cursor:pointer;z-index:5;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+  .reg-nav:hover{background:var(--p);color:#fff}
+  .reg-prev{left:306px} .reg-next{right:238px}
+  .mobile .reg-text{position:static;transform:none;width:100%;border-radius:0;background:#1b1628}
+  .mobile .reg-tabs{position:static;transform:none;width:100%;flex-direction:row;overflow-x:auto;padding:10px;background:#f4effc}
+  .mobile .reg-tab{flex:none}
+  .mobile .reg-tab.on{transform:none}
+  .mobile .reg-prev{left:8px;top:26%} .mobile .reg-next{right:8px;top:26%}
+
+  /* Module 6: 高级问答 (Amazon Premium Q&A Accordion) */
+  .qa-list{border:1px solid #ded9e8;border-radius:10px;overflow:hidden;background:#fff}
+  .qa-item{border-bottom:1px solid #ebe7f3} .qa-item:last-child{border-bottom:0}
+  .qa-q{display:flex;align-items:center;gap:12px;padding:13px 16px;cursor:pointer;font-weight:700;font-size:14.5px;user-select:none}
+  .qa-q:hover{background:#faf7ff}
+  .qa-badge{display:inline-flex;width:26px;height:26px;border-radius:4px;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex:none}
+  .qa-badge.q{background:#373342;color:#fff}
+  .qa-badge.a{background:#e77600;color:#fff}
+  .qa-arrow{margin-left:auto;color:#666;font-size:13px;transition:transform .2s}
+  .qa-item.open .qa-arrow{transform:rotate(180deg);color:var(--p)}
+  .qa-a{display:none;padding:0 16px 14px 16px;font-size:14px;color:#333;line-height:1.5;background:#fcfbfe}
+  .qa-item.open .qa-a{display:flex;gap:12px;align-items:flex-start}
+
+  .flag{background:#fff3cd;border:1px solid #ffe08a;border-radius:4px;padding:1px 6px;font-size:12px;display:none;color:#7c5800;font-weight:600}
+  .review .flag{display:inline-block}
   .panel{display:none;background:#faf7ff;border:1px dashed var(--p);margin:12px 20px;padding:12px 16px;font-size:13px;border-radius:8px}
   .review .panel{display:block}
-  .panel table{border-collapse:collapse;width:100%} .panel td,.panel th{border-bottom:1px solid #e5dcf5;padding:4px 6px;text-align:left}
+  .panel table{border-collapse:collapse;width:100%} .panel td,.panel th{border-bottom:1px solid #e5dcf5;padding:5px 6px;text-align:left}
 
   .frame.mobile{width:min(390px,100%)}
   .panel{overflow-x:auto}
@@ -104,13 +130,15 @@
 </head>
 <body>
 <div class="topbar">
-  <b>amazon</b><span class="muted" style="color:#ccc">UXEKAN Listing 预览（内部审阅用，非真实页面）</span>
+  <b>amazon</b><span class="muted" style="color:#ccc">UXEKAN Listing 预览（2026-12-11 按《水枪图片调整意见》全面修订版）</span>
   <span class="sp"></span>
   <button class="btn on" data-view="desktop">桌面</button>
   <button class="btn" data-view="mobile">手机</button>
   <button class="btn" id="rv">审阅模式</button>
 </div>
-<div class="note">当前范围：单喷枪 UX-PW-G09L（蓝）/ UX-PW-G09H（黑）。已更新：高端浅色品牌横幅、可滑动 6 场景轮播、产品优势与对比表、红色 0° 喷嘴方向统一。价格、评分为占位；🟡 = 待核实。</div>
+<div class="note">
+  <b>v1.9 第四轮精修已落实：</b>① 连接图（`PT01` &amp; `A4_detail_4`）左子图 `3/8"` 快插水管与右侧 `M22` 水管全部校正为 `0.0°` 铅垂笔直状态，并按 `F5` 真实比例匹配接口管径 ② 旋转功能图（`PT03` &amp; `A4_detail_2`）严格参照 `F5` 实拍图还原公头完全插入快插母头的真实连接状态与管枪比例 ③ `A2_color_2_black` 改为高对比度浅色摄影棚背景 ④ `A5_scene_2` 与 `A5_scene_4` 喷射水雾扇面分别匹配黑色 `60°` 与白色 `40°` 角度。
+</div>
 
 <div class="frame desktop" id="frame">
   <div class="crumb">Patio, Lawn &amp; Garden › Outdoor Power Tools › Pressure Washers &amp; Accessories › Pressure Washer Accessories</div>
@@ -131,10 +159,10 @@
         <tr><td>Model</td><td>UX-PW-G09</td></tr>
         <tr><td>Maximum Pressure</td><td>4500 PSI / 31 MPa</td></tr>
         <tr><td>Maximum Flow</td><td>8 GPM / 30 L/min</td></tr>
+        <tr><td>Net Weight</td><td>1.21 lbs (550 g — gun body)</td></tr>
         <tr><td>Max Water Temp</td><td>180°F, cold water recommended <span class="flag">🟡 待工厂确认</span></td></tr>
-        <tr><td>Inlet / Outlet</td><td>3/8" QC swivel plug / 1/4" QC coupler</td></tr>
-        <tr><td>Material</td><td>Forged brass (nickel-plated), stainless steel, plastic</td></tr>
-        <tr><td>Included</td><td>5 nozzle tips, M22-14mm &amp; M22-15mm adapters</td></tr>
+        <tr><td>Inlet / Outlet</td><td>3/8" QC 360° swivel plug / 1/4" stainless QC coupler</td></tr>
+        <tr><td>Included</td><td>1× Short Gun, 5× Nozzle Tips, M22-14mm &amp; M22-15mm Adapters</td></tr>
       </table>
       <hr>
       <b style="font-size:16px">About this item</b>
@@ -145,52 +173,73 @@
   <div class="panel" id="panel"></div>
 
   <div class="sec">
-    <h2>From the brand</h2>
+    <h2>From the brand <span class="flag">品牌故事：已精简小字 + 仅保留蓝黑双色卡</span></h2>
     <div class="aplus bs">
-      <img class="hero" src="assets/2abfd84d875055b2/aplus/BrandStory/BS_background_1464x625.jpg" alt="UXEKAN Brand Story">
-      <div class="cards">
-        <img src="assets/2abfd84d875055b2/aplus/BrandStory/BS_card_promise_362x453.jpg" alt="Our Promise">
-        <img src="assets/2abfd84d875055b2/aplus/BrandStory/BS_card_blue_362x453.jpg" alt="UXEKAN Short Gun Blue">
-        <img src="assets/2abfd84d875055b2/aplus/BrandStory/BS_card_black_362x453.jpg" alt="UXEKAN Short Gun Black">
+      <img class="hero" src="assets/e40b2cc79cf38fb1/aplus/BrandStory/BS_background_1464x625.jpg?v=v8" alt="UXEKAN Brand Story">
+      <div class="cards2">
+        <div class="bscard" onclick="col='blue';render()" title="点击切换预览蓝色款">
+          <img src="assets/e40b2cc79cf38fb1/aplus/BrandStory/BS_card_blue_362x453.jpg?v=v8" alt="UXEKAN Short Gun Blue">
+        </div>
+        <div class="bscard" onclick="col='black';render()" title="点击切换预览黑色款">
+          <img src="assets/e40b2cc79cf38fb1/aplus/BrandStory/BS_card_black_362x453.jpg?v=v8" alt="UXEKAN Short Gun Black">
+        </div>
       </div>
     </div>
   </div>
 
   <div class="sec">
-    <h2>Product Description</h2>
+    <h2>Product Description <span class="muted" style="font-weight:400;font-size:13px">（蓝 / 黑两色共用同一套高级 A+：`05_A+/UX-PW-G09_通用A+/`）</span></h2>
     <div class="aplus" id="aplus"></div>
   </div>
 
   <div class="sec">
-    <h2>Videos</h2>
-    <video id="vid2" controls style="width:100%;max-width:970px;display:block;margin:0 auto" src="assets/2abfd84d875055b2/video/G09_main_video_placeholder_1920x1080.mp4"></video>
+    <h2>Videos <span class="flag">🟡 实拍视频制作中，当前为最新图片合成占位视频</span></h2>
+    <video id="vid2" controls style="width:100%;max-width:970px;display:block;margin:0 auto;border-radius:10px" src="assets/e40b2cc79cf38fb1/video/G09_main_video_placeholder_1920x1080.mp4?v=v8"></video>
   </div>
 </div>
 
 <script>
+const V = "?v=v8";
+const AP = "assets/e40b2cc79cf38fb1/aplus/shared/";
 const SKU = {
-  blue:  {code:"UX-PW-G09L", name:"Blue",  dir:"assets/2abfd84d875055b2/gallery/UX-PW-G09L/", ap:"assets/2abfd84d875055b2/aplus/UX-PW-G09L/"},
-  black: {code:"UX-PW-G09H", name:"Black", dir:"assets/2abfd84d875055b2/gallery/UX-PW-G09H/", ap:"assets/2abfd84d875055b2/aplus/UX-PW-G09H/"}
+  blue:  {code:"UX-PW-G09L", name:"Blue",  dir:"assets/e40b2cc79cf38fb1/gallery/UX-PW-G09L/"},
+  black: {code:"UX-PW-G09H", name:"Black", dir:"assets/e40b2cc79cf38fb1/gallery/UX-PW-G09H/"}
 };
 const IMGS = [
-  ["MAIN","主图","本商品抠图（带品牌枪 + 对应勾选蓝/黑的彩盒 + 5色喷嘴按0°→65°排列 + 2转接头）","纯白底、无文字；黑色彩盒勾选 Black；红0°已改为一致俯视视角"],
-  ["PT01","接头使用 ✅（前置首图）","转接头实拍抠图 + 程序绘制","优先解决竞品头号退货痛点（接口买错、不接花园水管）"],
-  ["PT02","防缠绕 ✅","抠图 + AI 背景 bg_dark_studio","核心差异化卖点"],
-  ["PT03","内部构造","说明书线稿 + AI 背景","解决漏水/耐用担忧"],
-  ["PT04","5色喷嘴用途 + 包装清单","实拍喷嘴抠图（红0°俯视视角统一、15°黄色校准、按0°→65°排列）","红0°/黄15°/绿25°/白40°/黑65°"],
-  ["PT05","省力扳机 ✅","抠图 + 局部放大","手感与安全锁卖点"],
-  ["PT06","对比图 ✅","抠图 + 程序绘制","与普通原装长杆对比，强化升级理由"],
-  ["PT07","产品索引图","抠图 + 标注","180°F 暂定 🟡"],
-  ["PT08","场景图 ✅","AI 场景（参考本商品生成）scene_driveway / app_* / scene_foam_car","AI 场景，实拍到位后优先替换"]
+  ["MAIN","主图","E2 实拍立体盒枪组合精抠无白边（黑款保留原双白框对齐，仅原位迁移对勾）+ 5色俯视喷嘴(0°→65°) + 2不锈钢转接头","已清净盒枪缝隙与边缘白底，黑款双白框 100% 对齐"],
+  ["PT01","副图1 · 连接图","垂直进水口特写 + 铅垂扶正的 3/8快插水管 & M22螺口水管（按 F5 真实比例匹配）+ 转接头","已将左子图及右侧两列水管彻底扶正为笔直状态，并按 F5 管枪比例匹配接口大小"],
+  ["PT02","副图2 · 细节介绍图","无白底净抠水枪主体 + 统一浅色背景 + BUILT TO LAST 底栏","已彻底清除手柄镂空顶部与底部残留白底"],
+  ["PT03","副图3 · 旋转功能图","严格参照 F5 实拍图完全插接状态与真实管枪比例 + 双色单向3D透视旋转环（俯视水枪顺时针 ↻ / 水管逆时针 ↺）","已按 F5 实拍图还原 3/8 公头完全插入快插母头的连接状态及真实管枪比例"],
+  ["PT04","副图4 · 易扣扳机 ✅","无白底净抠水枪主体 + 扳机/紫色安全锁双局部放大","已同步更新无白底净抠水枪主体"],
+  ["PT05","副图5 · 对比图","左：F7 完整老式黄铜头黑水枪 ➜ 右：无白底净抠 UXEKAN 升级水枪","已同步更新无白底净抠水枪主体"],
+  ["PT06","副图6 · 包含图","5色喷嘴扇面 + 50%占比 WHAT'S IN THE BOX（左侧突出无白底大号主水枪）","已同步更新无白底净抠水枪主体"],
+  ["PT07","副图7 · 场景图","全新 AI 生成自然手持冲洗大图 + 右下带 UXEKAN FOAM CANNON PRO 贴标 PA 壶图","已重新生成无错乱手持冲洗图，PA壶严格参考套装表 C5/C6"]
 ];
+
+const DETAILS = [
+  ["A4_detail_1_brass_valve_1464x600.jpg", "1. Forged Brass Core", "Forged Brass Valve", "Nickel-plated forged brass valve core holds steady pressure up to 4500 PSI while resisting rust, pitting, and internal leaks.", "🟡 待老板拿到厂家阀芯实拍后可一键替换本张"],
+  ["A4_detail_2_swivel_1464x600.jpg", "2. 360° Swivel Inlet", "360° Anti-Kink Swivel", "The stainless steel 3/8\" inlet rotates freely on the hose so twists and knots never slow you down.", ""],
+  ["A4_detail_3_trigger_lock_1464x600.jpg", "3. Easy-Pull Trigger", "Effortless Pull & Lock", "Upgraded low-effort trigger reduces hand fatigue, while the flip-up purple lock prevents accidental spray.", ""],
+  ["A4_detail_4_adapters_1464x600.jpg", "4. M22 Adapters", "Fits Most Washers", "Connects directly to 3/8\" QC hoses, or fits M22-14mm and M22-15mm hoses with both stainless adapters included.", ""],
+  ["A4_detail_5_nozzles_1464x600.jpg", "5. 5 Spray Tips", "5 Quick-Connect Tips", "Includes 0°, 15°, 25°, 40°, and 65° color-coded tips for pinpoint stripping, concrete cleaning, and gentle car rinsing.", ""]
+];
+
 const SCENES = [
-  ["A6_scene_1_cars.jpg", "Car & SUV Detailing"],
-  ["A6_scene_2_driveway.jpg", "Concrete Driveways"],
-  ["A6_scene_3_deck.jpg", "Wooden Decks & Patios"],
-  ["A6_scene_4_siding.jpg", "House Siding & Fences"],
-  ["A6_scene_5_foam.jpg", "Foam Cannon Ready*"],
-  ["A6_scene_6_heavy.jpg", "Heavy-Duty Outdoor Power"]
+  ["A5_scene_1_snow_foam_1464x600.jpg", "Snow Foam Wash", "Thick Snow Foam Pre-Wash", "Pairs seamlessly with any 1/4\" quick-connect foam cannon to blanket vehicles in rich, grime-lifting snow foam."],
+  ["A5_scene_2_car_rinse_1464x600.jpg", "Cars & Trucks", "Spotless Vehicle Rinsing", "Compact one-hand control lets you rinse roofs, wheel wells, and lower panels without dragging an awkward long wand."],
+  ["A5_scene_3_motorcycle_1464x600.jpg", "Motorcycles & ATVs", "Motorcycles, Bikes & ATVs", "Compact short-gun reach gets around wheels, engines, and tight frames safely and easily."],
+  ["A5_scene_4_driveway_1464x600.jpg", "Driveways & Concrete", "Driveways & Sidewalks", "Blast away embedded dirt, moss, and oil stains from concrete driveways, garage floors, and walkways."],
+  ["A5_scene_5_deck_fence_1464x600.jpg", "Decks & Fences", "Patios, Decks & Fences", "Refresh weathered wood decks, vinyl siding, brick walls, and backyard fences with steady, controlled pressure."]
 ];
+
+const QAS = [
+  ["Will this connect directly to a standard garden hose?", "No. This short gun is built for high-pressure washers only (via 3/8\" quick-connect, M22-14mm, or M22-15mm high-pressure hoses) and will not fit a regular garden hose or faucet."],
+  ["How do I know which included adapter fits my pressure washer hose?", "If your hose has a 3/8\" female quick-connect socket, plug it straight into the gun. For M22 threaded hoses, use the M22-14mm adapter alone, or thread on both included adapters for M22-15mm hoses."],
+  ["Can I attach my snow foam cannon or extension wand to the front?", "Yes. The stainless steel 1/4\" quick-connect outlet accepts all standard 1/4\" nozzle tips, snow foam cannons, extension wands, and surface cleaners."],
+  ["Does the swivel still rotate smoothly under pressure?", "Yes. The built-in 3/8\" stainless steel swivel inlet keeps the hose from twisting and tangling as you move around your vehicle."],
+  ["What comes inside the box?", "1× UXEKAN short pressure washer gun, 5× color-coded spray tips (0°, 15°, 25°, 40°, 65°), 1× M22-14mm to 3/8\" QC adapter, 1× M22-15mm adapter, and 1× user manual."]
+];
+
 const TITLE = c => `UXEKAN Short Pressure Washer Gun 4500 PSI, Forged Brass Power Washer Gun with 360° Swivel 3/8" Inlet, 1/4" Quick Connect, 5 Nozzle Tips, M22-14mm & M22-15mm Adapters, Foam Cannon Compatible, ${c}`;
 const BUL = [
  "<b>FORGED BRASS VALVE:</b> The valve body is forged brass with nickel plating, so the water path resists corrosion and wear instead of pitting the way a cast body does. Rated to 4500 PSI / 8 GPM, it holds a steady stream through a full car wash, from the first panel to the last wheel, without the leak that starts at a soft casting seam.",
@@ -199,10 +248,15 @@ const BUL = [
  "<b>M22 ADAPTERS INCLUDED:</b> The inlet is a 3/8 inch quick-connect swivel plug, and M22-14mm plus M22-15mm adapters come in the box, so the handle fits the two coupling sizes used by most gas and electric pressure washers with no separate fitting order. The 1/4 inch quick-connect outlet takes standard pressure washer tips, a foam cannon or a surface cleaner. For pressure washers only; does not connect to a garden hose or faucet.",
  "<b>SAFETY LOCK AND STORAGE:</b> A trigger lock stops the handle from firing while you swap tips or drag the hose across a driveway. Use cold water (max 180°F). Flush the valve with clean water after a soap pass so detergent residue does not sit inside it, and drain the handle before winter storage so trapped water has nowhere to freeze and split the body. <span class='flag'>🟡 水温暂定</span>"
 ];
-let col = "blue", cur = 0, carIdx = 0;
+
+let col = "blue", cur = 0, detIdx = 0, scnIdx = 0, cmpBannerMode = false;
 const $ = id => document.getElementById(id);
-function media(){ return IMGS.map(r => ({type:"img", src: SKU[col].dir + r[0] + ".jpg", meta:r}))
-  .concat([{type:"video", src:"assets/2abfd84d875055b2/video/G09_main_video_placeholder_1920x1080.mp4", meta:["VIDEO","主视频（占位）","图片动效合成（ffmpeg）","实拍视频制作中，到位后替换"]}]); }
+
+function media(){
+  return IMGS.map(r => ({type:"img", src: SKU[col].dir + r[0] + ".jpg" + V, meta:r}))
+    .concat([{type:"video", src:"assets/e40b2cc79cf38fb1/video/G09_main_video_placeholder_1920x1080.mp4" + V, meta:["VIDEO","主视频（占位）","最新主副图+真实枪头场景合成（ffmpeg 1080p）","实拍视频制作中，到位后一键替换"]}]);
+}
+
 function show(i){
   cur = i; const m = media()[i]; const st = $("stage");
   st.querySelectorAll("img,video").forEach(e => e.remove());
@@ -212,122 +266,169 @@ function show(i){
   $("tag").textContent = `${SKU[col].code} · ${m.meta[0]} · ${m.meta[1]}`;
   document.querySelectorAll(".thumbs .t").forEach((t, k) => t.classList.toggle("on", k === i));
 }
-function goCar(idx){
-  const tr = $("carTrack"); if (!tr) return;
-  carIdx = (idx + SCENES.length) % SCENES.length;
-  tr.scrollTo({left: carIdx * tr.clientWidth, behavior: "smooth"});
-  syncDots();
+
+function setDet(idx){
+  detIdx = (idx + DETAILS.length) % DETAILS.length;
+  const d = DETAILS[detIdx];
+  $("detImg").src = AP + d[0] + V;
+  $("detStep").innerHTML = `FEATURE ${detIdx + 1} / ${DETAILS.length} ${d[4] ? `<span class="flag">${d[4]}</span>` : ""}`;
+  $("detTitle").textContent = d[2];
+  $("detBody").textContent = d[3];
+  document.querySelectorAll("#detTabs .reg-tab").forEach((b, k) => b.classList.toggle("on", k === detIdx));
 }
-function syncDots(){
-  document.querySelectorAll(".car-dot").forEach((d, k) => d.classList.toggle("on", k === carIdx));
-  const lbl = $("carCount"); if (lbl) lbl.textContent = `${carIdx + 1} / ${SCENES.length} · 左右滑动或点击切换`;
+
+function setScn(idx){
+  scnIdx = (idx + SCENES.length) % SCENES.length;
+  const s = SCENES[scnIdx];
+  $("scnImg").src = AP + s[0] + V;
+  $("scnStep").textContent = `APPLICATION ${scnIdx + 1} / ${SCENES.length}`;
+  $("scnTitle").textContent = s[2];
+  $("scnBody").textContent = s[3];
+  document.querySelectorAll("#scnTabs .reg-tab").forEach((b, k) => b.classList.toggle("on", k === scnIdx));
 }
+
+function toggleCmpMode(){
+  cmpBannerMode = !cmpBannerMode;
+  $("cmpNative").style.display = cmpBannerMode ? "none" : "grid";
+  $("cmpBanner").style.display = cmpBannerMode ? "block" : "none";
+  $("cmpBtn").textContent = cmpBannerMode ? "当前：免ASIN整图方案（点击切回高级比较表2）" : "当前：高级比较表2（点击预览免ASIN整图备用方案）";
+  $("cmpBtn").classList.toggle("on", cmpBannerMode);
+}
+
+function renderAplus(){
+  $("aplus").innerHTML = `
+    <div style="margin-bottom:8px"><span class="flag">模块 1 · 品牌主视觉（A1_brand_hero_1464x600.jpg，已去小字改用 CLEAN HARDER. KINK-FREE.）</span></div>
+    <img src="${AP}A1_brand_hero_1464x600.jpg${V}" style="border-radius:12px;border:1px solid #e5ddf4" alt="UXEKAN Clean Harder Kink-Free">
+
+    <div class="ah">
+      <span class="ah-left">Two Colors. Same Heavy-Duty Core.</span>
+      <span class="flag">模块 2 · 包含文本的高级双图片（650:350 × 2，蓝黑共用一套A+）</span>
+    </div>
+    <div class="dual-grid">
+      <div class="dual-card">
+        <img src="${AP}A2_color_1_blue_650x350.jpg${V}" alt="Classic Blue UX-PW-G09L">
+        <h4>Classic Blue (UX-PW-G09L)</h4>
+        <p>High-visibility signature blue body with forged brass valve, stainless 360° swivel, 5 spray tips, and M22 adapters.</p>
+      </div>
+      <div class="dual-card">
+        <img src="${AP}A2_color_2_black_650x350.jpg${V}" alt="Stealth Black UX-PW-G09H">
+        <h4>Stealth Black (UX-PW-G09H)</h4>
+        <p>Sleek matte black finish built to the exact same 4500 PSI commercial-grade standard for pro and home detailers.</p>
+      </div>
+    </div>
+
+    <div class="ah">
+      <span class="ah-left">Feel the Heavy-Duty Difference</span>
+      <div style="display:flex;align-items:center;gap:8px">
+        <span class="flag">模块 3 · 实测称重对比（⚠️后台比较表2必填自有ASIN，已备免ASIN整图）</span>
+        <button class="mini-toggle" id="cmpBtn" onclick="toggleCmpMode()">当前：高级比较表2（点击预览免ASIN整图备用方案）</button>
+      </div>
+    </div>
+    <div class="cmp3" id="cmpNative">
+      <div class="cmp-col">
+        <img src="${AP}A3_compare_1_cheap_300x225.jpg${V}" alt="Cheap Aluminum Valve Gun 190g">
+        <div class="ctitle">Cheap Aluminum-Valve Gun</div>
+        <div class="cmp-item"><b>Core &amp; Weight</b>190 g (0.42 lb) — Thin aluminum valve corrodes and leaks fast.</div>
+        <div class="cmp-item"><b>Fittings &amp; Inlet</b>Basic brass coupler &amp; fixed M22 inlet that twists the hose.</div>
+        <div class="cmp-item"><b>Trigger &amp; Adapters</b>Hollow plastic feel; adapters rarely included.</div>
+      </div>
+      <div class="cmp-col">
+        <img src="${AP}A3_compare_2_brass_300x225.jpg${V}" alt="Common Brass Nozzle Gun 470g">
+        <div class="ctitle">Common Brass-Nozzle Gun</div>
+        <div class="cmp-item"><b>Core &amp; Weight</b>470 g (1.04 lb) — Standard brass internals.</div>
+        <div class="cmp-item"><b>Fittings &amp; Inlet</b>Soft brass 1/4" coupler tarnishes &amp; wears; fixed inlet kinks hose.</div>
+        <div class="cmp-item"><b>Trigger &amp; Adapters</b>Stiff trigger pull causes hand fatigue on full washes.</div>
+      </div>
+      <div class="cmp-col ours">
+        <img src="${AP}A3_compare_3_uxekan_300x225.jpg${V}" alt="UXEKAN Stainless Swivel Gun 550g">
+        <div class="ctitle">★ UXEKAN Stainless Swivel Gun</div>
+        <div class="cmp-item"><b>Core &amp; Weight</b>550 g (1.21 lb) — Solid forged brass nickel-plated valve.</div>
+        <div class="cmp-item"><b>Fittings &amp; Inlet</b>Rust-proof stainless 1/4" QC + 360° anti-kink stainless swivel.</div>
+        <div class="cmp-item"><b>Trigger &amp; Adapters</b>Easy-pull trigger, purple safety lock &amp; M22-14/15 adapters included.</div>
+      </div>
+    </div>
+    <div id="cmpBanner" style="display:none">
+      <img src="${AP}A3_compare_banner_1464x600.jpg${V}" style="border-radius:12px;border:1px solid #e5ddf4" alt="3-Gun Comparison Banner">
+    </div>
+
+    <div class="ah">
+      <span class="ah-left">Built Where It Counts</span>
+      <span class="flag">模块 4 · 高级规则轮播（5张功能细节 1464:600，第1张待厂家阀芯实拍可换）</span>
+    </div>
+    <div class="reg-box">
+      <div class="reg-stage">
+        <img id="detImg" src="${AP}${DETAILS[0][0]}${V}" alt="Feature Detail">
+        <button class="reg-nav reg-prev" onclick="setDet(detIdx-1)" aria-label="Prev">‹</button>
+        <button class="reg-nav reg-next" onclick="setDet(detIdx+1)" aria-label="Next">›</button>
+      </div>
+      <div class="reg-text">
+        <div class="step" id="detStep">FEATURE 1 / 5 <span class="flag">${DETAILS[0][4]}</span></div>
+        <h4 id="detTitle">${DETAILS[0][2]}</h4>
+        <p id="detBody">${DETAILS[0][3]}</p>
+      </div>
+      <div class="reg-tabs" id="detTabs">
+        ${DETAILS.map((d, i) => `<button class="reg-tab ${i===0?'on':''}" onclick="setDet(${i})">${d[1]}</button>`).join("")}
+      </div>
+    </div>
+
+    <div class="ah">
+      <span class="ah-left">One Setup for Every Outdoor Job</span>
+      <span class="flag">模块 5 · 高级规则轮播（5张清洗场景 1464:600，无喷嘴度数标签，含PA泡沫壶后续可复用）</span>
+    </div>
+    <div class="reg-box">
+      <div class="reg-stage">
+        <img id="scnImg" src="${AP}${SCENES[0][0]}${V}" alt="Cleaning Scene">
+        <button class="reg-nav reg-prev" onclick="setScn(scnIdx-1)" aria-label="Prev">‹</button>
+        <button class="reg-nav reg-next" onclick="setScn(scnIdx+1)" aria-label="Next">›</button>
+      </div>
+      <div class="reg-text">
+        <div class="step" id="scnStep">APPLICATION 1 / 5</div>
+        <h4 id="scnTitle">${SCENES[0][2]}</h4>
+        <p id="scnBody">${SCENES[0][3]}</p>
+      </div>
+      <div class="reg-tabs" id="scnTabs">
+        ${SCENES.map((s, i) => `<button class="reg-tab ${i===0?'on':''}" onclick="setScn(${i})">${s[1]}</button>`).join("")}
+      </div>
+    </div>
+
+    <div class="ah">
+      <span class="ah-left">Frequently Asked Questions</span>
+      <span class="flag">模块 6 · 高级问答（🟡 老板自行编写定稿，以下为占位参考）</span>
+    </div>
+    <div class="qa-list">
+      ${QAS.map((qa, i) => `
+        <div class="qa-item ${i===0?'open':''}" onclick="this.classList.toggle('open')">
+          <div class="qa-q"><span class="qa-badge q">Q</span><span>${qa[0]}</span><span class="qa-arrow">▼</span></div>
+          <div class="qa-a"><span class="qa-badge a">A</span><span>${qa[1]}</span></div>
+        </div>`).join("")}
+    </div>
+  `;
+}
+
 function render(){
   const s = SKU[col];
-  $("title").textContent = TITLE(s.name); $("colname").textContent = s.name;
+  $("title").textContent = TITLE(s.name);
+  $("colname").textContent = s.name;
   $("bullets").innerHTML = BUL.map(b => `<li>${b}</li>`).join("");
   $("thumbs").innerHTML = media().map((m, i) => m.type === "img"
     ? `<div class="t" onclick="show(${i})"><img src="${m.src}"></div>`
-    : `<div class="t" onclick="show(${i})"><img src="${s.dir}PT08.jpg"><div class="play">▶</div></div>`).join("");
+    : `<div class="t" onclick="show(${i})"><img src="${s.dir}PT07.jpg${V}"><div class="play">▶</div></div>`).join("");
   $("sw").innerHTML = Object.entries(SKU).map(([k, v]) =>
-    `<div class="sw ${k === col ? "on" : ""}" onclick="col='${k}';render()"><img src="${v.dir}MAIN.jpg"><div>${v.name}</div></div>`).join("");
-  const ap = s.ap;
-  $("aplus").innerHTML = `
-    <img src="${ap}A1_header_970x600.jpg">
-    <div class="ah">Connects in Seconds</div>
-    <div class="row3">
-      <div class="cap"><img src="${ap}A2_connect_1_300x300.jpg"><h4>3/8" Quick-Connect Hose</h4><p>Plugs straight into the gun's 3/8" swivel plug.</p></div>
-      <div class="cap"><img src="${ap}A2_connect_2_300x300.jpg"><h4>M22-14mm Hose</h4><p>Add the included M22-14mm to 3/8" QC adapter.</p></div>
-      <div class="cap"><img src="${ap}A2_connect_3_300x300.jpg"><h4>M22-15mm Hose</h4><p>Use both included adapters for a 15mm hose.</p></div>
-    </div>
-    <div class="ah">Built Where It Counts</div>
-    <div class="row4">
-      <div class="cap"><img src="${ap}A3_feature_1_220x220.jpg"><h4>Forged Brass Valve</h4><p>Nickel-plated brass resists corrosion and wear.</p></div>
-      <div class="cap"><img src="${ap}A3_feature_2_220x220.jpg"><h4>360° Swivel Inlet</h4><p>The hose turns with you instead of kinking.</p></div>
-      <div class="cap"><img src="${ap}A3_feature_3_220x220.jpg"><h4>Easy-Pull Trigger</h4><p>A light squeeze for long washing sessions.</p></div>
-      <div class="cap"><img src="${ap}A3_feature_4_220x220.jpg"><h4>Safety Lock</h4><p>Locks the trigger while you swap tips.</p></div>
-    </div>
-
-    <div class="ah">Built for Every Outdoor Job</div>
-    <div class="car-wrap">
-      <button class="car-btn car-prev" onclick="goCar(carIdx-1)" aria-label="Previous">‹</button>
-      <div class="car-track" id="carTrack">
-        ${SCENES.map(([fn, alt]) => `<div class="car-slide"><img src="${ap}${fn}" alt="${alt}"></div>`).join("")}
-      </div>
-      <button class="car-btn car-next" onclick="goCar(carIdx+1)" aria-label="Next">›</button>
-      <div class="car-bar">
-        ${SCENES.map((_, i) => `<button class="car-dot ${i===0?'on':''}" onclick="goCar(${i})"></button>`).join("")}
-        <span class="car-hint" id="carCount">1 / ${SCENES.length} · 左右滑动或点击切换</span>
-      </div>
-    </div>
-
-    <div style="height:22px"></div><img src="${ap}A4_nozzles_970x300.jpg">
-    <div style="height:20px"></div><img src="${ap}A5_adapter_guide_970x600.jpg">
-
-    <div class="ah">Why Upgrade to UXEKAN UX-PW-G09?</div>
-    <div class="adv-grid">
-      <div class="adv-card"><h4>Forged Brass vs. Cheap Cast Metal</h4><p>Forged, nickel-plated brass valve internals resist pitting, chemical corrosion, and pressure fatigue up to 4500 PSI — stopping leaks where cast valves fail.</p></div>
-      <div class="adv-card"><h4>True 360° Anti-Kink Swivel</h4><p>Built-in stainless 3/8" swivel plug rotates smoothly as you walk around vehicles, eliminating hose twists and wrist strain.</p></div>
-      <div class="adv-card"><h4>Universal Fit Right Out of the Box</h4><p>Includes both M22-14mm and M22-15mm stainless adapters plus a 1/4" QC outlet — fits most gas &amp; electric washers without extra orders.</p></div>
-      <div class="adv-card"><h4>Complete 5-Tip Kit &amp; Ergonomic Grip</h4><p>Color-coded 0°/15°/25°/40°/65° tips cover everything from rust removal to gentle glass rinsing, paired with an easy-pull trigger and purple safety lock.</p></div>
-    </div>
-
-    <div class="ah">How UXEKAN Compares</div>
-    <div class="tbl-wrap">
-      <table class="cmp">
-        <thead>
-          <tr><th>Feature</th><th class="ours">UXEKAN UX-PW-G09 (Blue / Black)</th><th>Ordinary Cast Short Gun</th><th>Factory Stock Long Wand</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Valve &amp; Water Path</td><td class="ours"><span class="ok">✓</span> Forged Brass (Nickel-Plated) + Stainless Tube</td><td>Basic Cast Metal / Plastic</td><td>Plastic / Basic Brass</td></tr>
-          <tr><td>Max Pressure / Flow</td><td class="ours"><span class="ok">✓</span> 4500 PSI / 8 GPM</td><td>3000–4000 PSI / 5–7 GPM</td><td>2000–3500 PSI</td></tr>
-          <tr><td>360° Swivel Inlet</td><td class="ours"><span class="ok">✓</span> Built-in Stainless 3/8" Swivel</td><td><span class="no">✕</span> Fixed Inlet (Hose Twists)</td><td><span class="no">✕</span> Fixed Inlet</td></tr>
-          <tr><td>Included Nozzle Tips</td><td class="ours"><span class="ok">✓</span> 5 Color-Coded Tips (0°–65°)</td><td>Often Sold Separately</td><td>1–3 Basic Tips</td></tr>
-          <tr><td>Hose Adapters Included</td><td class="ours"><span class="ok">✓</span> M22-14mm &amp; M22-15mm Included</td><td>Usually M22-14mm Only</td><td>Brand-Specific Only</td></tr>
-          <tr><td>Foam Cannon Control</td><td class="ours"><span class="ok">✓</span> Compact 1-Hand Balance (1/4" QC)</td><td>Compact</td><td><span class="no">✕</span> Long &amp; Front-Heavy</td></tr>
-          <tr><td>Trigger Safety Lock</td><td class="ours"><span class="ok">✓</span> Easy-Pull Trigger + Purple Lock</td><td>Stiff Trigger</td><td>Basic Lock</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="ah">Technical Specifications</div>
-    <div class="tech-grid">
-      <div class="tech-row"><b>Model</b><span>UX-PW-G09 (G09L Blue / G09H Black)</span></div>
-      <div class="tech-row"><b>Max Pressure</b><span>4500 PSI / 31 MPa</span></div>
-      <div class="tech-row"><b>Max Flow Rate</b><span>8 GPM / 30 L/min</span></div>
-      <div class="tech-row"><b>Max Water Temp</b><span>180°F (Cold Water Recommended) <span class="flag">🟡</span></span></div>
-      <div class="tech-row"><b>Valve Body</b><span>Forged Brass, Nickel-Plated</span></div>
-      <div class="tech-row"><b>Inlet Connection</b><span>Stainless 3/8" Quick-Connect 360° Swivel Plug</span></div>
-      <div class="tech-row"><b>Outlet Connection</b><span>Stainless 1/4" Quick-Connect Coupler</span></div>
-      <div class="tech-row"><b>In the Box</b><span>1× Gun, 5× Nozzle Tips, 2× M22 Adapters</span></div>
-    </div>
-
-    <div class="ah">FAQ</div>
-    <div class="faq">
-      <b>Will it connect to my garden hose?</b><span>No. This gun is for pressure washers only.</span>
-      <b>What comes in the box?</b><span>1 short gun, 5 quick-connect nozzle tips, 1 M22-14mm to 3/8" QC adapter, 1 M22-15mm adapter. Thread seal tape is not included.</span>
-      <b>It leaks at the connection. What should I do?</b><span>Make sure every connection is fully seated and snug, check that the O-ring is in place, and wrap the threads with thread seal tape if needed.</span>
-      <b>Can I use hot water?</b><span>Max water temperature 180°F; cold water is recommended. <span class="flag">🟡</span></span>
-      <b>Will my foam cannon fit?</b><span>Yes, any foam cannon with a standard 1/4" quick-connect plug.</span>
-    </div>`;
-  const tr = $("carTrack");
-  if (tr) {
-    carIdx = 0;
-    tr.addEventListener("scroll", () => {
-      const idx = Math.round(tr.scrollLeft / Math.max(1, tr.clientWidth));
-      if (idx !== carIdx) { carIdx = idx; syncDots(); }
-    });
-  }
-  $("panel").innerHTML = `<b>审阅信息 — ${s.code}</b>（图片目录 04_主图副图/${s.code}/，A+ 目录 05_A+/${s.code}/）
-    <table><tr><th>文件</th><th>模块</th><th>素材来源</th><th>备注</th></tr>
-    ${media().map(m => `<tr><td>${m.meta[0]}</td><td>${m.meta[1]}</td><td>${m.meta[2]}</td><td>${m.meta[3]}</td></tr>`).join("")}</table>
-    <p>AI prompt 见 工作文件_非提交/prompts.md；文案见 03_文案/listing_文案.md。</p>`;
+    `<div class="sw ${k === col ? "on" : ""}" onclick="col='${k}';render()"><img src="${v.dir}MAIN.jpg${V}"><div>${v.name}</div></div>`).join("");
+  $("panel").innerHTML = `<b>审阅清单 — ${s.code}</b>（主副图目录：<code>04_主图副图/${s.code}/</code>，共 1 主图 + 7 副图；通用高级 A+ 目录：<code>05_A+/UX-PW-G09_通用A+/</code>）
+    <table><tr><th>文件</th><th>模块</th><th>素材构成</th><th>2026-12-11 修改落实说明</th></tr>
+    ${media().map(m => `<tr><td><b>${m.meta[0]}</b></td><td>${m.meta[1]}</td><td>${m.meta[2]}</td><td>${m.meta[3]}</td></tr>`).join("")}</table>
+    <p style="margin:8px 0 0">A+ 上传文案与防坑说明见 <code>05_A+/A+_文案与上传说明.md</code>；非提交工作文件与 AI Prompt 记录见 <code>工作文件_非提交/prompts.md</code>。</p>`;
   show(Math.min(cur, media().length - 1));
 }
+
 document.querySelectorAll("[data-view]").forEach(b => b.onclick = () => {
-  document.querySelectorAll("[data-view]").forEach(x => x.classList.remove("on")); b.classList.add("on");
-  $("frame").className = "frame " + b.dataset.view; });
+  document.querySelectorAll("[data-view]").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  $("frame").className = "frame " + b.dataset.view;
+});
 $("rv").onclick = () => { document.body.classList.toggle("review"); $("rv").classList.toggle("on"); };
+renderAplus();
 render();
 </script>
 <script>
