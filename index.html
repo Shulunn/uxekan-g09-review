@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<meta name="preview-revision" content="e40b2cc79cf38fb1">
+<meta name="preview-revision" content="8ec02552d2808668">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UXEKAN G09 — Amazon Listing Preview（2026-12-11 按老板意见更新版）</title>
 <style>
@@ -137,7 +137,7 @@
   <button class="btn" id="rv">审阅模式</button>
 </div>
 <div class="note">
-  <b>v1.9 第四轮精修已落实：</b>① 连接图（`PT01` &amp; `A4_detail_4`）左子图 `3/8"` 快插水管与右侧 `M22` 水管全部校正为 `0.0°` 铅垂笔直状态，并按 `F5` 真实比例匹配接口管径 ② 旋转功能图（`PT03` &amp; `A4_detail_2`）严格参照 `F5` 实拍图还原公头完全插入快插母头的真实连接状态与管枪比例 ③ `A2_color_2_black` 改为高对比度浅色摄影棚背景 ④ `A5_scene_2` 与 `A5_scene_4` 喷射水雾扇面分别匹配黑色 `60°` 与白色 `40°` 角度。
+  <b>v1.11 最新精修已落实：</b>① <b>4K 水枪无损重抠与全站更新</b>：重新从 `img01_G09L` / `img02_G09H` 4000×2250 原图精抠 `gun_blue.png` / `gun_black.png`，彻底修复前端 `1/4"` 不锈钢快插接头高光处曾被误镂空的缺口并净化全部白边，同步更新主图、副图（`PT01`~`PT07`）、通用高级 A+（`A1`/`A3`/`A4`）、品牌故事及主视频 ② <b>副图 1 &amp; `A4_detail_4` 右子图 M22-15mm 转接头已上下翻转</b>（母口六角朝上对接 `M22-14mm` 公头，公头外螺纹朝下对接 `M22-15mm` 水管），展现正确物理连接方向 ③ <b>主图 `2/3` 3D 彩盒 + 齐平五色喷嘴</b>全部就位。
 </div>
 
 <div class="frame desktop" id="frame">
@@ -175,13 +175,13 @@
   <div class="sec">
     <h2>From the brand <span class="flag">品牌故事：已精简小字 + 仅保留蓝黑双色卡</span></h2>
     <div class="aplus bs">
-      <img class="hero" src="assets/e40b2cc79cf38fb1/aplus/BrandStory/BS_background_1464x625.jpg?v=v8" alt="UXEKAN Brand Story">
+      <img class="hero" src="assets/8ec02552d2808668/aplus/BrandStory/BS_background_1464x625.jpg?v=v13" alt="UXEKAN Brand Story">
       <div class="cards2">
         <div class="bscard" onclick="col='blue';render()" title="点击切换预览蓝色款">
-          <img src="assets/e40b2cc79cf38fb1/aplus/BrandStory/BS_card_blue_362x453.jpg?v=v8" alt="UXEKAN Short Gun Blue">
+          <img src="assets/8ec02552d2808668/aplus/BrandStory/BS_card_blue_362x453.jpg?v=v13" alt="UXEKAN Short Gun Blue">
         </div>
         <div class="bscard" onclick="col='black';render()" title="点击切换预览黑色款">
-          <img src="assets/e40b2cc79cf38fb1/aplus/BrandStory/BS_card_black_362x453.jpg?v=v8" alt="UXEKAN Short Gun Black">
+          <img src="assets/8ec02552d2808668/aplus/BrandStory/BS_card_black_362x453.jpg?v=v13" alt="UXEKAN Short Gun Black">
         </div>
       </div>
     </div>
@@ -194,20 +194,20 @@
 
   <div class="sec">
     <h2>Videos <span class="flag">🟡 实拍视频制作中，当前为最新图片合成占位视频</span></h2>
-    <video id="vid2" controls style="width:100%;max-width:970px;display:block;margin:0 auto;border-radius:10px" src="assets/e40b2cc79cf38fb1/video/G09_main_video_placeholder_1920x1080.mp4?v=v8"></video>
+    <video id="vid2" controls style="width:100%;max-width:970px;display:block;margin:0 auto;border-radius:10px" src="assets/8ec02552d2808668/video/G09_main_video_placeholder_1920x1080.mp4?v=v13"></video>
   </div>
 </div>
 
 <script>
-const V = "?v=v8";
-const AP = "assets/e40b2cc79cf38fb1/aplus/shared/";
+const V = "?v=v13";
+const AP = "assets/8ec02552d2808668/aplus/shared/";
 const SKU = {
-  blue:  {code:"UX-PW-G09L", name:"Blue",  dir:"assets/e40b2cc79cf38fb1/gallery/UX-PW-G09L/"},
-  black: {code:"UX-PW-G09H", name:"Black", dir:"assets/e40b2cc79cf38fb1/gallery/UX-PW-G09H/"}
+  blue:  {code:"UX-PW-G09L", name:"Blue",  dir:"assets/8ec02552d2808668/gallery/UX-PW-G09L/"},
+  black: {code:"UX-PW-G09H", name:"Black", dir:"assets/8ec02552d2808668/gallery/UX-PW-G09H/"}
 };
 const IMGS = [
-  ["MAIN","主图","E2 实拍立体盒枪组合精抠无白边（黑款保留原双白框对齐，仅原位迁移对勾）+ 5色俯视喷嘴(0°→65°) + 2不锈钢转接头","已清净盒枪缝隙与边缘白底，黑款双白框 100% 对齐"],
-  ["PT01","副图1 · 连接图","垂直进水口特写 + 铅垂扶正的 3/8快插水管 & M22螺口水管（按 F5 真实比例匹配）+ 转接头","已将左子图及右侧两列水管彻底扶正为笔直状态，并按 F5 管枪比例匹配接口大小"],
+  ["MAIN","主图","E2 原视角完整 3D 彩盒（等比缩小至 2/3）+ 4K 无损净抠正版水枪（修复前端不锈钢快插镂空，无白边）+ 齐平5色俯视喷嘴(0°→65°) + 2不锈钢转接头","已用 4K 原图重抠蓝/黑水枪本体，不锈钢头无镂空、无白边；黑色喷嘴与其余4枚喷嘴完全齐平"],
+  ["PT01","副图1 · 连接图","垂直进水口特写 + 铅垂对称的 3/8快插水管 & M22螺口水管 + 转接头（右列 M22-15mm 转接头采用与上方一致的俯视视角重制）","右子图 M22-15mm 转接头已重制为与上方转接头完全一致的微俯视视角（六角母口朝上、外螺纹向下弧线）"],
   ["PT02","副图2 · 细节介绍图","无白底净抠水枪主体 + 统一浅色背景 + BUILT TO LAST 底栏","已彻底清除手柄镂空顶部与底部残留白底"],
   ["PT03","副图3 · 旋转功能图","严格参照 F5 实拍图完全插接状态与真实管枪比例 + 双色单向3D透视旋转环（俯视水枪顺时针 ↻ / 水管逆时针 ↺）","已按 F5 实拍图还原 3/8 公头完全插入快插母头的连接状态及真实管枪比例"],
   ["PT04","副图4 · 易扣扳机 ✅","无白底净抠水枪主体 + 扳机/紫色安全锁双局部放大","已同步更新无白底净抠水枪主体"],
@@ -254,7 +254,7 @@ const $ = id => document.getElementById(id);
 
 function media(){
   return IMGS.map(r => ({type:"img", src: SKU[col].dir + r[0] + ".jpg" + V, meta:r}))
-    .concat([{type:"video", src:"assets/e40b2cc79cf38fb1/video/G09_main_video_placeholder_1920x1080.mp4" + V, meta:["VIDEO","主视频（占位）","最新主副图+真实枪头场景合成（ffmpeg 1080p）","实拍视频制作中，到位后一键替换"]}]);
+    .concat([{type:"video", src:"assets/8ec02552d2808668/video/G09_main_video_placeholder_1920x1080.mp4" + V, meta:["VIDEO","主视频（占位）","最新主副图+真实枪头场景合成（ffmpeg 1080p）","实拍视频制作中，到位后一键替换"]}]);
 }
 
 function show(i){
